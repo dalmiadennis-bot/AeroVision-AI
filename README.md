@@ -1,110 +1,155 @@
+# AEROVISION-AI 🌍
+### AI-Powered Hyperlocal Air Quality Monitoring and Pollution Intelligence
 
-# AEROVISION-AI 
+**AEROVISION-AI** is a team-based hackathon project focused on making hyperlocal air-quality information easier to access, visualize and understand.
 
-### AI-Based Air Pollution Monitoring and Prediction
+The platform combines pollution datasets, geographical visualization, weather information and an experimental machine-learning prediction component into an interactive dashboard focused on Bengaluru.
 
-Air pollution is a major problem in many cities, but understanding pollution data is not always easy. We created **AEROVISION-AI** to make air quality information easier to access, explore, and understand.
+## 🚀 Project Overview
 
-Our project brings air quality data, pollution analysis, weather information, and AI-based predictions together in one dashboard.
+Air pollution is a significant urban challenge. However, understanding pollution patterns across different locations can be difficult when information is presented only through raw datasets.
 
-## About the Project
+AEROVISION-AI addresses this challenge through a centralized dashboard that allows users to explore pollution information using interactive maps, analytical charts and monitoring features.
 
-AEROVISION-AI is a dashboard designed to help users explore air pollution data in a simple and visual way.
+The project explores how data analytics and machine learning can support better understanding of urban air-quality patterns.
 
-Instead of going through raw datasets, users can view information through charts, maps, and different sections of the dashboard.
+## ✨ Key Features
 
-The project also includes an AI-based prediction section to explore how pollution levels may change.
+- **Air Quality Dashboard:** Displays pollution-related information through an organized interface.
+- **Interactive Pollution Map:** Visualizes geographical pollution information.
+- **Pollution Analytics:** Presents pollution measurements and trends using charts.
+- **Experimental ML Prediction:** Includes a machine-learning component for PM2.5 prediction.
+- **Weather Integration:** Displays weather information alongside pollution data.
+- **Bus Monitoring Simulation:** Uses simulated bus sensor data to explore mobile pollution monitoring.
+- **Pollution Hotspots:** Provides geographical representations of identified pollution hotspots.
 
-## Features
+## 🛠️ Technology Stack
 
-- **Air Quality Dashboard** – Displays air quality information in an organized way.
-- **Pollution Map** – Helps visualize pollution across different locations.
-- **Analytics** – Allows users to explore pollution data and trends.
-- **AI Prediction** – Includes a section for predicting future pollution levels.
-- **Weather Information** – Shows weather-related information alongside pollution data.
-- **Bus Monitoring** – Includes a bus monitoring section in the dashboard.
-- **Interactive Interface** – Brings different pollution-related information together in one place.
+**Frontend**
+- React.js
+- Vite
+- JavaScript
+- React Leaflet
+- Leaflet
+- Recharts
+- CSS
 
-## Why AEROVISION-AI?
+**Backend**
+- Python
+- Flask
+- Flask-CORS
+- REST API
 
-We wanted to work on a project that connects technology with a real-world problem.
+**Machine Learning and Data Processing**
+- Scikit-learn
+- Pandas
+- NumPy
+- Joblib
 
-Air pollution affects people's daily lives, but pollution data can sometimes be difficult to understand. Our idea was to create a dashboard that presents this information in a clearer way and uses AI to explore pollution prediction.
-
-## Tech Stack
-
-- React
-- Python / Backend API
-- Machine Learning
-- Data Visualization
+**Deployment and Development**
 - GitHub
 - Render
+- VS Code
 
-## Project Structure
+## 🏗️ Project Structure
 
 ```text
 AEROVISION-AI/
 │
-├── frontend/        # Frontend dashboard
-├── backend/         # Backend and API
-├── README.md        # Project documentation
-└── ...
+├── backend/
+│   ├── app.py
+│   ├── aerovision_pm25_model.pkl
+│   ├── data/
+│   ├── services/
+│   └── requirements.txt
+│
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── App.jsx
+│   │   ├── Analytics.jsx
+│   │   ├── PollutionMap.jsx
+│   │   ├── App.css
+│   │   └── main.jsx
+│   ├── package.json
+│   └── vite.config.js
+│
+├── data/
+├── final_data/
+├── notebooks/
+├── .gitignore
+└── README.md
 ```
 
-## Running the Frontend Locally
+## 💻 Running the Project Locally
 
-Clone the repository:
+### 1. Clone the repository
 
 ```bash
-git clone https://github.com/NIVEDITHA0810/AEROVISION-AI.git
+git clone https://github.com/dalmiadennis-bot/AeroVision-AI.git
+cd AeroVision-AI
 ```
 
-Move into the frontend folder:
+### 2. Set up the backend
 
 ```bash
-cd AEROVISION-AI/frontend
+cd backend
+pip install -r requirements.txt
+python app.py
 ```
 
-Install the dependencies:
+### 3. Set up the frontend
+
+Open another terminal:
 
 ```bash
+cd frontend
 npm install
-```
-
-Start the development server:
-
-```bash
 npm run dev
 ```
 
-To create a production build:
+Open the local URL provided by Vite in your browser.
 
-```bash
-npm run build
-```
+**Note:** The frontend must be configured to communicate with the running backend API.
 
-## Live Demo
+## 🌐 Live Demo
 
-[View AEROVISION-AI Dashboard](https://aerovision-final-2026.onrender.com)
+[Explore the AEROVISION-AI Dashboard](https://aerovision-final-2026.onrender.com/)
 
-## Team Members
+## 📊 Data and Prediction
+
+The project uses pollution datasets containing parameters such as:
+
+- PM2.5
+- PM10
+- NO2
+- Traffic intensity
+- Geographical coordinates
+- Weather-related measurements
+
+The project includes simulated bus sensor records and an experimental machine-learning component for PM2.5 prediction.
+
+The prediction component is intended for project demonstration and exploration, not as a validated environmental forecasting system.
+
+## 👥 Team Members
 
 - Shreya Saju
 - Dalmia Dennis
 - Niranjan Menon
 - Niveditha S.
 
-## Future Improvements
+Developed collaboratively as a team hackathon project.
 
-- Improve prediction accuracy
-- Add more real-time pollution data
-- Expand pollution monitoring to more locations
-- Improve the dashboard and visualization
-- Add more useful air quality insights
+## 🔮 Future Improvements
 
-## Our Goal
+- Improve machine-learning prediction performance.
+- Integrate additional real-world pollution sensor sources.
+- Expand geographical monitoring coverage.
+- Improve pollution forecasting capabilities.
+- Introduce more detailed air-quality insights and alerts.
 
-To make air pollution data easier to understand and use AI to help explore pollution trends.
+## 🎯 Project Goal
+
+To make hyperlocal air-quality information more accessible through interactive visualization, data analytics and machine-learning exploration.
 
 **AEROVISION-AI — Understanding air quality through data and AI.**
-
