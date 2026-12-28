@@ -134,7 +134,7 @@ The prediction component is intended for project demonstration and exploration, 
 ## 👥 Team Members
 
 - Shreya Saju
-- Dalmia Dennis
+- Dalmia Dennis Kalapurekal
 - Niranjan Menon
 - Niveditha S.
 
